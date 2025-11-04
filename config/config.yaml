@@ -1,0 +1,84 @@
+# Diabetes Prediction Data Preparation Project Configuration
+
+data:
+  input_file: "data/diabetes.csv"
+  output_dir: "data/processed"
+  raw_data_dir: "data/raw"
+  
+  # Column mappings (map actual CSV columns to expected names)
+  column_mapping:
+    Pregnancies: "Pregnant"
+    BloodPressure: "Diastolic_BP"
+    SkinThickness: "Skin_Fold"
+    Insulin: "Serum_Insulin"
+    DiabetesPedigreeFunction: "Diabetes_Pedigree"
+    Outcome: "Class"
+  
+  # Features that should not have zero values (biologically impossible)
+  zero_impossible_features:
+    - "Glucose"
+    - "Diastolic_BP"
+    - "Skin_Fold"
+    - "Serum_Insulin"
+    - "BMI"
+  
+  target_column: "Class"
+
+preprocessing:
+  # Missing value handling
+  missing_value_strategy:
+    numerical: "median"  # median, mean, mode
+    categorical: "mode"
+  
+  # Outlier detection
+  outlier_method: "iqr"  # iqr, zscore
+  outlier_threshold: 1.5  # for IQR multiplier
+  
+  # Scaling
+  scaling_method: "standard"  # standard, minmax, robust
+  scaler_comparison: true  # Compare StandardScaler vs MinMaxScaler
+  
+  # Feature engineering
+  create_age_groups: true
+  age_group_bins: [0, 30, 50, 70, 100]
+  age_group_labels: ["young", "middle-aged", "senior", "elderly"]
+  
+  create_bmi_categories: true
+  bmi_bins: [0, 18.5, 25, 30, 100]
+  bmi_labels: ["underweight", "normal", "overweight", "obese"]
+  
+  create_glucose_categories: true
+  glucose_bins: [0, 100, 140, 200, 500]
+  glucose_labels: ["normal", "prediabetic", "diabetic", "severe"]
+  
+  # Encoding
+  encoding_method: "label"  # label, onehot
+  
+feature_selection:
+  use_correlation_analysis: true
+  correlation_threshold: 0.8
+  use_selectkbest: true
+  k_best_features: 10
+  score_func: "mutual_info_classif"
+
+dimensionality_reduction:
+  use_pca: true
+  n_components: null  # null for automatic, or specify number
+  variance_explained_threshold: 0.95
+
+imbalance_handling:
+  method: "smote"  # smote, adasyn, random_oversample, random_undersample, smoteenn
+  random_state: 42
+
+output:
+  save_cleaned_data: true
+  save_processed_data: true
+  save_reports: true
+  reports_dir: "reports"
+  models_dir: "models"
+
+logging:
+  level: "INFO"
+  log_file: "reports/processing.log"
+
+

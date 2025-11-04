@@ -1,0 +1,288 @@
+{
+    "dataset_info": {
+        "shape": [
+            768,
+            9
+        ],
+        "columns": [
+            "Pregnant",
+            "Glucose",
+            "Diastolic_BP",
+            "Skin_Fold",
+            "Serum_Insulin",
+            "BMI",
+            "Diabetes_Pedigree",
+            "Age",
+            "Class"
+        ],
+        "dtypes": {
+            "Pregnant": "int64",
+            "Glucose": "int64",
+            "Diastolic_BP": "int64",
+            "Skin_Fold": "int64",
+            "Serum_Insulin": "int64",
+            "BMI": "float64",
+            "Diabetes_Pedigree": "float64",
+            "Age": "int64",
+            "Class": "int64"
+        },
+        "memory_usage": 0.052860260009765625
+    },
+    "missing_values": {
+        "missing_nan": {
+            "Missing Count": {
+                "Pregnant": 0,
+                "Glucose": 0,
+                "Diastolic_BP": 0,
+                "Skin_Fold": 0,
+                "Serum_Insulin": 0,
+                "BMI": 0,
+                "Diabetes_Pedigree": 0,
+                "Age": 0,
+                "Class": 0
+            },
+            "Percentage": {
+                "Pregnant": 0.0,
+                "Glucose": 0.0,
+                "Diastolic_BP": 0.0,
+                "Skin_Fold": 0.0,
+                "Serum_Insulin": 0.0,
+                "BMI": 0.0,
+                "Diabetes_Pedigree": 0.0,
+                "Age": 0.0,
+                "Class": 0.0
+            }
+        },
+        "impossible_zeros": {
+            "Glucose": {
+                "count": 5,
+                "percentage": 0.6510416666666667
+            },
+            "Diastolic_BP": {
+                "count": 35,
+                "percentage": 4.557291666666666
+            },
+            "Skin_Fold": {
+                "count": 227,
+                "percentage": 29.557291666666668
+            },
+            "Serum_Insulin": {
+                "count": 374,
+                "percentage": 48.69791666666667
+            },
+            "BMI": {
+                "count": 11,
+                "percentage": 1.4322916666666665
+            }
+        },
+        "total_missing_values": 0
+    },
+    "type_inconsistencies": {},
+    "target_distribution": {
+        "distribution": {
+            "0": 500,
+            "1": 268
+        },
+        "percentages": {
+            "0": 65.10416666666666,
+            "1": 34.89583333333333
+        },
+        "imbalance_ratio": 1.8656716417910448
+    },
+    "summary_statistics": {
+        "Pregnant": {
+            "count": 768.0,
+            "mean": 3.8450520833333335,
+            "std": 3.3695780626988694,
+            "min": 0.0,
+            "25%": 1.0,
+            "50%": 3.0,
+            "75%": 6.0,
+            "max": 17.0
+        },
+        "Glucose": {
+            "count": 768.0,
+            "mean": 120.89453125,
+            "std": 31.97261819513622,
+            "min": 0.0,
+            "25%": 99.0,
+            "50%": 117.0,
+            "75%": 140.25,
+            "max": 199.0
+        },
+        "Diastolic_BP": {
+            "count": 768.0,
+            "mean": 69.10546875,
+            "std": 19.355807170644777,
+            "min": 0.0,
+            "25%": 62.0,
+            "50%": 72.0,
+            "75%": 80.0,
+            "max": 122.0
+        },
+        "Skin_Fold": {
+            "count": 768.0,
+            "mean": 20.536458333333332,
+            "std": 15.952217567727637,
+            "min": 0.0,
+            "25%": 0.0,
+            "50%": 23.0,
+            "75%": 32.0,
+            "max": 99.0
+        },
+        "Serum_Insulin": {
+            "count": 768.0,
+            "mean": 79.79947916666667,
+            "std": 115.24400235133817,
+            "min": 0.0,
+            "25%": 0.0,
+            "50%": 30.5,
+            "75%": 127.25,
+            "max": 846.0
+        },
+        "BMI": {
+            "count": 768.0,
+            "mean": 31.992578124999998,
+            "std": 7.884160320375446,
+            "min": 0.0,
+            "25%": 27.3,
+            "50%": 32.0,
+            "75%": 36.6,
+            "max": 67.1
+        },
+        "Diabetes_Pedigree": {
+            "count": 768.0,
+            "mean": 0.47187630208333325,
+            "std": 0.3313285950127749,
+            "min": 0.078,
+            "25%": 0.24375,
+            "50%": 0.3725,
+            "75%": 0.62625,
+            "max": 2.42
+        },
+        "Age": {
+            "count": 768.0,
+            "mean": 33.240885416666664,
+            "std": 11.760231540678685,
+            "min": 21.0,
+            "25%": 24.0,
+            "50%": 29.0,
+            "75%": 41.0,
+            "max": 81.0
+        },
+        "Class": {
+            "count": 768.0,
+            "mean": 0.3489583333333333,
+            "std": 0.47695137724279896,
+            "min": 0.0,
+            "25%": 0.0,
+            "50%": 0.0,
+            "75%": 1.0,
+            "max": 1.0
+        }
+    },
+    "correlations": {
+        "matrix": {
+            "Pregnant": {
+                "Pregnant": 1.0,
+                "Glucose": 0.12945867149927248,
+                "Diastolic_BP": 0.14128197740713966,
+                "Skin_Fold": -0.08167177444900726,
+                "Serum_Insulin": -0.07353461435162822,
+                "BMI": 0.017683090727830565,
+                "Diabetes_Pedigree": -0.03352267296261304,
+                "Age": 0.5443412284023392,
+                "Class": 0.22189815303398636
+            },
+            "Glucose": {
+                "Pregnant": 0.12945867149927248,
+                "Glucose": 1.0,
+                "Diastolic_BP": 0.1525895865686646,
+                "Skin_Fold": 0.05732789073817692,
+                "Serum_Insulin": 0.3313571099202092,
+                "BMI": 0.2210710694589828,
+                "Diabetes_Pedigree": 0.13733729982837092,
+                "Age": 0.26351431982433343,
+                "Class": 0.46658139830687373
+            },
+            "Diastolic_BP": {
+                "Pregnant": 0.14128197740713966,
+                "Glucose": 0.1525895865686646,
+                "Diastolic_BP": 1.0,
+                "Skin_Fold": 0.2073705384030709,
+                "Serum_Insulin": 0.08893337837319314,
+                "BMI": 0.2818052888499109,
+                "Diabetes_Pedigree": 0.04126494793009856,
+                "Age": 0.23952794642136344,
+                "Class": 0.06506835955033277
+            },
+            "Skin_Fold": {
+                "Pregnant": -0.08167177444900726,
+                "Glucose": 0.05732789073817692,
+                "Diastolic_BP": 0.2073705384030709,
+                "Skin_Fold": 1.0,
+                "Serum_Insulin": 0.43678257012001326,
+                "BMI": 0.39257320415903835,
+                "Diabetes_Pedigree": 0.1839275729541631,
+                "Age": -0.11397026236774152,
+                "Class": 0.07475223191831946
+            },
+            "Serum_Insulin": {
+                "Pregnant": -0.07353461435162822,
+                "Glucose": 0.3313571099202092,
+                "Diastolic_BP": 0.08893337837319314,
+                "Skin_Fold": 0.43678257012001326,
+                "Serum_Insulin": 1.0,
+                "BMI": 0.19785905649310145,
+                "Diabetes_Pedigree": 0.1850709291680993,
+                "Age": -0.04216295473537695,
+                "Class": 0.13054795488404794
+            },
+            "BMI": {
+                "Pregnant": 0.017683090727830565,
+                "Glucose": 0.2210710694589828,
+                "Diastolic_BP": 0.2818052888499109,
+                "Skin_Fold": 0.39257320415903835,
+                "Serum_Insulin": 0.19785905649310145,
+                "BMI": 1.0,
+                "Diabetes_Pedigree": 0.14064695254510523,
+                "Age": 0.03624187009229395,
+                "Class": 0.2926946626444454
+            },
+            "Diabetes_Pedigree": {
+                "Pregnant": -0.03352267296261304,
+                "Glucose": 0.13733729982837092,
+                "Diastolic_BP": 0.04126494793009856,
+                "Skin_Fold": 0.1839275729541631,
+                "Serum_Insulin": 0.1850709291680993,
+                "BMI": 0.14064695254510523,
+                "Diabetes_Pedigree": 1.0,
+                "Age": 0.03356131243480539,
+                "Class": 0.17384406565296004
+            },
+            "Age": {
+                "Pregnant": 0.5443412284023392,
+                "Glucose": 0.26351431982433343,
+                "Diastolic_BP": 0.23952794642136344,
+                "Skin_Fold": -0.11397026236774152,
+                "Serum_Insulin": -0.04216295473537695,
+                "BMI": 0.03624187009229395,
+                "Diabetes_Pedigree": 0.03356131243480539,
+                "Age": 1.0,
+                "Class": 0.23835598302719757
+            },
+            "Class": {
+                "Pregnant": 0.22189815303398636,
+                "Glucose": 0.46658139830687373,
+                "Diastolic_BP": 0.06506835955033277,
+                "Skin_Fold": 0.07475223191831946,
+                "Serum_Insulin": 0.13054795488404794,
+                "BMI": 0.2926946626444454,
+                "Diabetes_Pedigree": 0.17384406565296004,
+                "Age": 0.23835598302719757,
+                "Class": 1.0
+            }
+        },
+        "high_correlation_pairs": []
+    }
+}
